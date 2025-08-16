@@ -1,0 +1,20 @@
+/* Import design tokens */
+@import "@stingray/design-tokens/dist/primitives.css";
+@import "@stingray/design-tokens/dist/semantic.css";
+
+/* Global styles for the component library */
+:root {
+  /* Component-specific CSS custom properties can be defined here */
+  /* These can override or extend the design tokens as needed */
+}
+
+/* Base reset for components */
+.stingray-component {
+  box-sizing: border-box;
+}
+
+.stingray-component *,
+.stingray-component *::before,
+.stingray-component *::after {
+  box-sizing: inherit;
+}
