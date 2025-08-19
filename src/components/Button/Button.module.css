@@ -79,16 +79,15 @@
   border-color: var(--color-on-background-30);
 
   &:hover:not(.disabled) {
-    background-color: var(--color-on-background-30);
+    background-color: var(--color-on-background-05);
     color: var(--color-on-background-primary);
-    border-color: var(--color-on-background-80);
+    border-color: var(--color-on-background-50);
     transform: translateY(-1px);
-    box-shadow: 0 2px 8px var(--color-on-background-30);
+    box-shadow: 0 2px 8px var(--color-on-background-10);
   }
 
   &:active:not(.disabled) {
-    background-color: var(--color-on-background-80);
-    color: var(--color-background-light);
+    background-color: var(--color-on-background-30);
     border-color: var(--color-on-background-primary);
     transform: translateY(0);
   }
@@ -100,13 +99,12 @@
   border-color: transparent;
 
   &:hover:not(.disabled) {
-    background-color: var(--color-on-background-30);
+    background-color: var(--color-on-background-05);
     color: var(--color-on-background-primary);
   }
 
   &:active:not(.disabled) {
-    background-color: var(--color-on-background-80);
-    color: var(--color-background-light);
+    background-color: var(--color-on-background-30);
   }
 }
 
