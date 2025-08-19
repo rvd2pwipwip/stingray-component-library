@@ -8,3 +8,4 @@ export type { ButtonProps } from "./components/Button";
 
 // Export styles (users can import this separately)
 import "./styles/global.css";
+import "./styles/themes.css";

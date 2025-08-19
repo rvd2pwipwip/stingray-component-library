@@ -1,0 +1,63 @@
+/* Theme system for light and dark modes */
+
+/* Light theme (default) */
+:root {
+  /* Background colors */
+  --color-background-primary: var(--color-background-light, #ffffff);
+  --color-background-secondary: var(--color-background-dark, #000000);
+
+  /* On-background colors for light theme */
+  --color-on-background-primary: rgba(0, 0, 0, 1);
+  --color-on-background-80: rgba(0, 0, 0, 0.8);
+  --color-on-background-30: rgba(0, 0, 0, 0.3);
+
+  /* Accent colors (same for both themes) */
+  --color-accent-primary: var(--color-stingray-500, #0070e0);
+  --color-accent-hover: var(--color-stingray-600, #005ab3);
+  --color-accent-active: var(--color-stingray-700, #00488f);
+  --color-on-accent-primary: var(--color-white, #ffffff);
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  /* Background colors */
+  --color-background-primary: var(--color-background-dark, #000000);
+  --color-background-secondary: var(--color-background-light, #ffffff);
+
+  /* On-background colors for dark theme */
+  --color-on-background-primary: rgba(255, 255, 255, 1);
+  --color-on-background-80: rgba(255, 255, 255, 0.8);
+  --color-on-background-30: rgba(255, 255, 255, 0.3);
+
+  /* Accent colors remain the same */
+  --color-accent-primary: var(--color-stingray-500, #0070e0);
+  --color-accent-hover: var(--color-stingray-600, #005ab3);
+  --color-accent-active: var(--color-stingray-700, #00488f);
+  --color-on-accent-primary: var(--color-white, #ffffff);
+}
+
+/* Alternative: CSS media query for system preference */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    /* Background colors */
+    --color-background-primary: var(--color-background-dark, #000000);
+    --color-background-secondary: var(--color-background-light, #ffffff);
+
+    /* On-background colors for dark theme */
+    --color-on-background-primary: rgba(255, 255, 255, 1);
+    --color-on-background-80: rgba(255, 255, 255, 0.8);
+    --color-on-background-30: rgba(255, 255, 255, 0.3);
+  }
+}
+
+/* Utility class for theme transitions */
+.theme-transition {
+  transition: background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Body background helper */
+body {
+  background-color: var(--color-background-primary);
+  color: var(--color-on-background-primary);
+}
